@@ -15,6 +15,10 @@
 
 Todo _Controller_ deve estar no _namespace_ `Controller`;
 
+#### Nome do controller
+
+Os _Controllers_ sempre devem terminar com `Controller` no nome, como no exemplo `MainController`. O arquivo também deve ser salvo com o mesmo nome (tudo em minúsculo, para compatibilidade com o Linux), ex: `maincontroller.class.php`;
+
 #### Extends
 
 O _Controller_ deve estender da classe `\Core\Controller`;
