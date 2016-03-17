@@ -1,16 +1,18 @@
 #### Exemplo de Model
 
-    <?php
-    namespace Model;
-    use \Core\Model;
+```php
+<?php
+namespace Model;
+use \Core\Model;
 
-    class UserModel extends Model {
-       public $id;
-       public $name;
-       public $email;
-       public $password;
-       public $active;
-    }
+class UserModel extends Model {
+   public $id;
+   public $name;
+   public $email;
+   public $password;
+   public $active;
+}
+```
 
 #### Namespace
 
