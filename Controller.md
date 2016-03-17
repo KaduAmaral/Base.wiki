@@ -1,15 +1,17 @@
 #### Exemplo de Controller
 
-    <?php
-    namespace Controller;
+```php
+<?php
+namespace Controller;
 
-    use \Core\Controller;
+use \Core\Controller;
 
-    class MainController extends Controller {
-       public function index(){
-          return 'Hello World';
-       }
-    }
+class MainController extends Controller {
+   public function index(){
+      return 'Hello World';
+   }
+}
+```
 
 #### _Namespace_
 
