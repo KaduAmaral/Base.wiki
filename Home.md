@@ -4,3 +4,4 @@
   - [Criando um Controller](https://github.com/KaduAmaral/Base/wiki/Controller)
   - [Criando um Model](https://github.com/KaduAmaral/Base/wiki/Model)
   - [Criando um View](https://github.com/KaduAmaral/Base/wiki/View)
+  - [Salvando um Model](https://github.com/KaduAmaral/Base/wiki/Salvando-um-Model)
