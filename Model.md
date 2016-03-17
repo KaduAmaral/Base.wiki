@@ -24,7 +24,9 @@ Os _Models_ sempre devem terminar com `Model` no nome, como no exemplo `UserMode
 
 Se o nome do model (sem o sufixo `Model`) for diferente da tabela no banco de dados, o model deverá receber uma propriedade estática que referencie a tabela:
 
-    private static $_reference = 'users';
+```php
+private static $_reference = 'users';
+```
 
 #### _Extends_
 
