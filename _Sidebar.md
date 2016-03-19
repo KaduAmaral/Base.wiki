@@ -7,7 +7,7 @@
   - [Criando um View](https://github.com/KaduAmaral/Base/wiki/View)
   - [Salvando um Model](https://github.com/KaduAmaral/Base/wiki/Salvando-um-Model)
 
-* [Get Start](https://github.com/KaduAmaral/Base/wiki)
+* [Get Start](https://github.com/KaduAmaral/Base/wiki_en)
 * [Instalation](https://github.com/KaduAmaral/Base/wiki/Instalation)
 * [Configuration](https://github.com/KaduAmaral/Base/wiki/Configuration)
 
