@@ -1,6 +1,6 @@
 ## Instalation
 
-To donload [Click here](https://github.com/KaduAmaral/Base/archive/master.zip).
+To download [Click here](https://github.com/KaduAmaral/Base/archive/master.zip).
 
 Unzip files in host folder, CSS,JS files  and images need to be in `public_html` folder.
 The _views_ (Server dinamic contents need to be in `view` folder in your app directory).
