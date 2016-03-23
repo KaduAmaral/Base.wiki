@@ -6,11 +6,49 @@ namespace Model;
 use \Core\Model;
 
 class UserModel extends Model {
-   public $id;
-   public $name;
-   public $email;
-   public $password;
-   public $active;
+   protected $id;
+   protected $name;
+   protected $password;
+
+   public function getId() {
+      return $this->id;
+   }
+   protected function setId($id) {
+      $this->id = $id;
+   }
+
+   public function getName() {
+      return $this->name;
+   }
+   public function setName($name) {
+      $this->name = $name;
+   }
+
+   public function getPassword() {
+      return $this->password;
+   }
+   public function setPassword($password) {
+      $this->password = $password;
+   }
+
+   protected function preSave() {
+      $this->_setError(NULL);
+      if (empty($this->name)) {
+         $this->_setError('Informe um nome...');
+         return FALSE;
+      }
+
+      if (empty($this->email)) {
+         $this->_setError('Informe um e-mail...');
+         return FALSE;
+      }
+
+      if (empty($this->senha)) {
+         $this->_setError('Informe uma senha...');
+         return FALSE;
+      }
+      return TRUE;
+   }
 }
 ?>
 ```
@@ -31,9 +69,6 @@ class UserModel extends Model {
 
     <label>Nome:</label>
     <input type="text" name="name"><br><br>
-
-    <label>E-mail:</label>
-    <input type="text" name="email"><br><br>
 
     <label>Senha:</label>
     <input type="text" name="password"><br><br>
@@ -60,23 +95,10 @@ class UserController extends Controller {
       if (is_null($user))
         return 'Erro...';
 
-      if (empty($user->name))
-        return 'Informe um nome...';
-
-      if (empty($user->email))
-        return 'Informe um e-mail...';
-
-      if (empty($user->senha))
-        return 'Informe uma senha...';
-
-      $user->senha = md5(SALT . $user->senha . SALT);
-
-      $user->active = 1;
-
-      if (self::$connection->save($user))
+      if ($user->save())
         return 'Salvo com sucesso.';
       else
-        return 'Erro ao tentar salver';
+        return 'Erro ao tentar salvar: ' . $user->_getError();
    }
 }
 ```
