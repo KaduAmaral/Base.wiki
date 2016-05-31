@@ -19,7 +19,18 @@ return objectify(Array(
             'user'   => 'DataBaseUser',
             'pass'   => 'DataBasePassword',
             'schema' => 'DataBaseName'
-        )
+        ),
+        'email' => Array( // Config for SendMail class $mail = new SendMail(); <== SendMail extends from PHPMailer
+            'debug'        => FALSE,
+            'smtp'         => TRUE,
+            'auth'         => TRUE,
+            'secure'       => 'ssl',
+            'host'         => 'smtp.contoso.com',
+            'port'         => 465,
+            'user'         => 'noreply@contoso.com',
+            'pass'         => 'drowssap',
+            'from'         => ['email'=>'noreply@contoso.com','name'=>'Contoso :: No Reply']
+       )
     ),
     'contoso-admin' => Array(
         'url'          => 'http://admin.contoso.com/',
