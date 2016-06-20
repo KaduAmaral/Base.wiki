@@ -6,9 +6,7 @@ Dentro da pasta da sua aplicação, crie o arquivo `config.php` e realize as con
 
 ```php
 <?php
-<?php
 
-use \Core\Routes\Router;
 use \Core\Config;
 
 Config::Set([
