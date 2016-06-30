@@ -1,4 +1,4 @@
-## Configuração
+## Configuration
 
 __Each application must be in a subdirectory on directory `/root/app/`.__
 
