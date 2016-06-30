@@ -1,4 +1,3 @@
-1. [Get Start](https://github.com/KaduAmaral/Base/wiki/wiki_en)
 1. [Instalation](https://github.com/KaduAmaral/Base/wiki/Instalation)
 1. [Configuration](https://github.com/KaduAmaral/Base/wiki/Configuration)
 1. [Documentation](https://github.com/KaduAmaral/Base/wiki/Documentation)
