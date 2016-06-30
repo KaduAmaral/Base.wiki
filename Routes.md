@@ -1,62 +1,62 @@
-## Rou
+## Routes
 
-No mesmo arquivo `config.php`, dentro da pasta da aplicação, você pode setar as rotas que desejar.
+On file `config.php`, inside of application folder, you can set the routes that you wants.
 
-### Exemplo:
+### I.E:
 
 ```php
 
 use \Core\Routes\Router;
 
-// Registrar Erro 404 - Alias para Router::error(404, [...])
+// Set Error 404 - Alias to Router::error(404, [...])
 Router::notfound([
    'controller' => 'Error',
    'action' => 'index'
 ]);
 
-// Registrar Erro 403
+// Register Error 403
 Router::error(403,[
    'controller' => 'Error',
    'action' => 'denied'
 ]);
 
-// Registrar rota: padrão: /
+// Register default route: /
 Router::main([
    'controller' => 'Main',
    'action'     => 'index'
 ]);
 
-// Registrar rota: /index, com base na rota padrão
+// Register route: /index, with copy of main route;
 Router::route('/index', Router::main());
 
-// Registrar rota: /entrar
-Router::route('/entrar', [
+// Register route: /singin
+Router::route('/singin', [
    'controller' => 'Login',
    'action' => 'index'
 ]);
 
-// Registrar rota: /post/<Parâmetro Numérico>
+// Register route: /post/<Numeric Param>
 Router::route('/post/:id',[
    'controller' => 'Main',
    'action' => 'teste'
 ])->params([
-      'id' => '\d+'
+      'id' => '\d+' // '<Param Name>' => '<Regular Expression>'
 ]);
 
-// Registrar rota: /post/<Parâmetro Aplfanumérico>
+// Register route: /post/<Alphanumeric Param>
 Router::route('/post/:slug',[
    'controller' => 'Main',
    'action' => 'action'
 ])->params([
-   'slug' => '[a-zA-Z0-9\-_]+'
+   'slug' => '[a-zA-Z0-9\-_]+' // '<Param Name>' => '<Regular Expression>'
 ]);
 
-// Registrar rota: /post/<Data no Formato DD-MM-AAAA>/<Parâmetro Aplfanumérico>
+// Register route: /post/<Date on Format NNNN-NN-NN>/<Alphanumeric Param>
 Router::route('/post/:date/:slug', [
    'controller' => 'Main',
    'action' => 'pdate'
 ])->params([
-   'date' => '[0-9]{2}-[0-9]{2}-[0-9]{4}',
-   'slug' => '[a-zA-Z0-9\-_]+'
+   'date' => '[0-9]{4}-[0-9]{2}-[0-9]{2}', // '<Param Name>' => '<Regular Expression>'
+   'slug' => '[a-zA-Z0-9\-_]+' // '<Param Name>' => '<Regular Expression>'
 ]);
 ```
