@@ -1,6 +1,7 @@
+#### [Home](https://github.com/KaduAmaral/Base/wiki)
+
 ### Português
 
-* [Início](https://github.com/KaduAmaral/Base/wiki) 
 * [Instalação](https://github.com/KaduAmaral/Base/wiki/Instala%C3%A7%C3%A3o) 
 * [Configuração](https://github.com/KaduAmaral/Base/wiki/Configura%C3%A7%C3%A3o) 
 * [Rotas](https://github.com/KaduAmaral/Base/wiki/Rotas)
