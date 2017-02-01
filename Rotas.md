@@ -1,8 +1,10 @@
 ## Rotas
 
-No mesmo arquivo `config.php`, dentro da pasta da aplicação, você pode setar as rotas que desejar.
+Na pasta da aplicação, crie o arquivo `routes.php`, você pode setar as rotas que desejar. Outra forma usar por _annotation_.
 
 ### Exemplo:
+
+#### routes.php
 
 ```php
 
@@ -59,4 +61,60 @@ Router::route('/post/:date/:slug', [
    'date' => '[0-9]{2}-[0-9]{2}-[0-9]{4}',
    'slug' => '[a-zA-Z0-9\-_]+'
 ]);
+```
+
+
+#### Annotations
+
+Por _annotation_, é gerado um arquivo `routes.cache.php`, sempre que fizer alteração em uma rota por _annotation_, é necessário apagar este arquivo para que seja gerado um com as alterações. 
+
+A sintaxe é bem simples:
+
+    @Route("/caminho-da/rota", {"atributos":"fomato-json"})
+
+Os atributos válidos são:
+
+ - `name`   - Nome da Rota, para identificação e geração de links.
+ - `params` - Parâmetros da URL, Ex: `@Route("/post/:slug", {"params":{"slug":"[a-ZA-Z0-9\-_]+"}})`
+ - `allows` - Método ["GET", "POST", "PUT", "DELETE", etc..] ("GET" - Padrão)
+
+Para aplicar as rotas nas _actions_ faça o seguinte:
+
+```php
+<?php
+
+namespace Controller;
+
+use \Core\Controller;
+
+class MainController extends Controller {
+
+   /**
+    * Página Inicial
+    * @Route("/", {"name":"main.index", "allows":"GET"})
+    */
+   public function index() {
+      return 'Página Inicial';
+   }
+
+   /**
+    * Página Contato
+    * @Route("/contato", {"name":"main.contato", "allows":"GET"})
+    */
+   public function contact() {
+      return 'Página Contato';
+   }
+
+   /**
+    * Post Contato
+    * @Route("/contato", {"name":"main.contato.post", "allows":"POST"})
+    */
+   public function postContact() {
+      if ($this->request->post)
+         return 'Hello '.$this->request->post['name'];
+      else
+         return $this->contact();
+   }
+
+}
 ```
