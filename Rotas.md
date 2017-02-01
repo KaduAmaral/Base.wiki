@@ -76,7 +76,7 @@ Os atributos válidos são:
 
  - `name`   - Nome da Rota, para identificação e geração de links.
  - `params` - Parâmetros da URL, Ex: `@Route("/post/:slug", {"params":{"slug":"[a-ZA-Z0-9\-_]+"}})`
- - `allows` - Método ["GET", "POST", "PUT", "DELETE", etc..] ("GET" - Padrão)
+ - `allows` - Método ["GET", "POST", "PUT", "DELETE", etc..] Padrão: "GET"
 
 Para aplicar as rotas nas _actions_ faça o seguinte:
 
