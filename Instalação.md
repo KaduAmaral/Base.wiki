@@ -8,7 +8,7 @@ Ou instale com o composer:
 
 Exemplo:
 
-    composer create-project kaduamaral/base=1.0.0-alpha.5.1 meusite
+    composer create-project kaduamaral/base=1.2.1 meu-site
 
 Descompacte os arquivos na pasta do host, a pasta `public_html` é a pasta pública do sistema, onde deve ser colocado os arquivos CSS, JS, Imagens e etc. As _views_ (Conteúdo dinâmico do servidor deve ser colocado dentro da pasta `view` que fica dentro da pasta do seu aplicativo desenvolvido sobre o Base, Ex.: 
 
